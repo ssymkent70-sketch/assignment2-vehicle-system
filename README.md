@@ -34,7 +34,7 @@ java Main
 
 ## Screenshots
 
-![Program output](C:\Users\user\Downloads\output.png.jpeg)
+![Program output](docs/screenshots/output.png.jpeg)
 
 ## Reflection
 Inheritance made the design simpler because `brand`, `year` and the driver logic are written only once in `Vehicle`. Method overriding lets each vehicle start and stop in its own way, while the loop in `Main` works with all of them as `Vehicle`.
